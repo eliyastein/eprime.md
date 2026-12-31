@@ -1,0 +1,16 @@
+{
+  "name": "eprime-md",
+  "owner": {
+    "name": "Eprime.md"
+  },
+  "metadata": {
+    "description": "Write in E-Prime and distinguish observations from assumptions."
+  },
+  "plugins": [
+    {
+      "name": "eprime",
+      "source": "./plugins/eprime",
+      "category": "Productivity"
+    }
+  ]
+}
