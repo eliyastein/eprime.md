@@ -126,7 +126,7 @@ Alfred Korzybski questioned the way we equate a person with a label.
 D. David Bourland Jr. took the experiment further and proposed English Prime,
 dropping every form of *to be*, even when it only helps another verb.
 
-Robert Anton Wilson, *Quantum Psychology* (New Falcon, 1990) offered his own interpretation.
+Robert Anton Wilson offered his own interpretation in *Quantum Psychology* (New Falcon, 1990).
 
 See [Prometheus.md](https://github.com/eliyastein/prometheus.md) for a similar experiment in LLM metacognition.
 
