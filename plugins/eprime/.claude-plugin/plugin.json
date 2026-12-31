@@ -1,0 +1,11 @@
+{
+  "name": "eprime",
+  "version": "0.1.0",
+  "license": "MIT",
+  "homepage": "https://github.com/eliyastein/eprime.md",
+  "repository": "https://github.com/eliyastein/eprime.md",
+  "author": {
+    "name": "Eprime.md"
+  },
+  "description": "Draft, rewrite, and check English prose in E-Prime."
+}

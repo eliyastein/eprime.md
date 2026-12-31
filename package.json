@@ -1,0 +1,9 @@
+{
+  "name": "eprime-md",
+  "version": "0.1.0",
+  "description": "Write in E-Prime and distinguish observations from assumptions.",
+  "license": "MIT",
+  "pi": {
+    "skills": ["./plugins/eprime/skills"]
+  }
+}
