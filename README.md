@@ -74,10 +74,6 @@ Run the commands for your agent, then start a new session. Codex and Claude Code
 share a [marketplace](.claude-plugin/marketplace.json). Pi reads
 [package.json](package.json). All three load the same [skill][skill].
 
-For a local install, run the commands from the root of a checkout and replace
-`eliyastein/eprime.md` with `"$PWD"`. In Pi, replace the whole `git:` source
-with `"$PWD"`.
-
 ### Codex
 
 ```sh
@@ -95,6 +91,16 @@ claude plugin install eprime --marketplace eliyastein/eprime.md
 
 > /eprime:eprime Check this incident report for E-Prime. Flag any guesses about the cause.
 
+Inside Claude Code you can also run
+`/plugin install eprime --marketplace eliyastein/eprime.md`.
+
+If your version lacks the `--marketplace` flag, use two steps.
+
+```text
+/plugin marketplace add eliyastein/eprime.md
+/plugin install eprime@eprime-md
+```
+
 ### Pi
 
 ```sh
@@ -103,19 +109,26 @@ pi install git:github.com/eliyastein/eprime.md
 
 > /skill:eprime Write a ghost story in three sentences. Let the house narrate.
 
+### From a local checkout
+
+```sh
+git clone https://github.com/eliyastein/eprime.md
+cd eprime.md
+```
+
+Run the same commands from the root of the checkout and replace
+`eliyastein/eprime.md` with `"$PWD"`. In Pi, replace the whole `git:` source
+with `"$PWD"`.
+
 ## Where this comes from
 
 Alfred Korzybski questioned the way we equate a person with a label.
 D. David Bourland Jr. took the experiment further and proposed English Prime,
 dropping every form of *to be*, even when it only helps another verb.
 
-Robert Anton Wilson, *Quantum Psychology* (New Falcon, 1990), chapter 13,
-"E and E-Prime," pp. 97-110, puts the idea to work with pairs of sentences.
-Look at the tenth pair on p. 99 and the surprise on p. 108. For a second
-experiment, try rewriting the questions on p. 143.
+Robert Anton Wilson, *Quantum Psychology* (New Falcon, 1990) offered his own interpretation.
 
-[Prometheus.md](https://github.com/eliyastein/prometheus.md) inspired the one-file
-skill and the packaging for all three agents.
+See [Prometheus.md](https://github.com/eliyastein/prometheus.md) for a similar experiment in LLM metacognition.
 
 ## License
 
